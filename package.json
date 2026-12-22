@@ -20,7 +20,7 @@
     "swiper": "14.2.0"
   },
   "overrides": {
-    "vite": "^6.4.3",
+    "vite": "^6.4.6",
     "esbuild": "$esbuild"
   }
 }
